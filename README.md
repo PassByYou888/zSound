@@ -15,9 +15,9 @@ zSound是从游戏引擎剥离而出的跨平台音频引擎，它支持所有�
 
 - MIPS(fpc-little endian), soft float, test pass on QEMU 
 - intel X86(fpc-x86), soft float
-- intel X86(delphi+fpc), hard float,80386,PENTIUM,PENTIUM2,PENTIUM3,PENTIUM4,PENTIUMM,COREI,COREAVX,COREAVX2
+- x86 (Delphi + FPC), hard float
 - intel X64(fpc-x86_64), soft float
-- intel X64(delphi+fpc), hard float,ATHLON64,COREI,COREAVX,COREAVX2
+- x86-64 (Delphi + FPC), hard float
 - ARM(fpc-arm32-eabi,soft float):ARMV3,ARMV4,ARMV4T,ARMV5,ARMV5T,ARMV5TE,ARMV5TEJ
 - ARM(fpc-arm32-eabi,hard float):ARMV6,ARMV6K,ARMV6T2,ARMV6Z,ARMV6M,ARMV7,ARMV7A,ARMV7R,ARMV7M,ARMV7EM
 - ARM(fpc-arm64-eabi,hard float):ARMV8，aarch64
@@ -48,3 +48,19 @@ zSound是从游戏引擎剥离而出的跨平台音频引擎，它支持所有�
 
 - create by.qq600585
 
+---
+
+## 技术体系构成
+
+按项目源码文件归类：
+
+- 音频编解码与语音体系（S16）
+- 基础库体系（S01）
+
+## 代码量统计
+
+- 代码行（非空、非注释）：107,642 行
+- 物理行：128,650 行
+- 代码文件：84 个
+- 语言构成：Pascal 107,188 行（99.6%）；ASM 415 行（0.4%）；Shell/Bat/PS 39 行（0.0%）
+- 统计口径：代码行为非空且非注释行，不统计二进制、窗体与工程描述文件。
