@@ -2,6 +2,7 @@
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/capabilities.html?cat=media](https://zpascal.net/capabilities.html?cat=media) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/zSound/issues)
 
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
 
@@ -19,17 +20,16 @@ zSound是从游戏引擎剥离而出的跨平台音频引擎，它支持所有�
 
 ---
 
-## CPU架构支持，test with Delphi 11/lazarus 3.2.0
+## CPU 架构支持（已用 Delphi 11 与 Lazarus 3.2.0 测试）
 
-- MIPS(fpc-little endian), soft float, test pass on QEMU 
-- intel X86(fpc-x86), soft float
-- x86 (Delphi + FPC), hard float
-- intel X64(fpc-x86_64), soft float
-- x86-64 (Delphi + FPC), hard float
-- ARM(fpc-arm32-eabi,soft float):ARMV3,ARMV4,ARMV4T,ARMV5,ARMV5T,ARMV5TE,ARMV5TEJ
-- ARM(fpc-arm32-eabi,hard float):ARMV6,ARMV6K,ARMV6T2,ARMV6Z,ARMV6M,ARMV7,ARMV7A,ARMV7R,ARMV7M,ARMV7EM
-- ARM(fpc-arm64-eabi,hard float):ARMV8，aarch64
-
+- MIPS（FPC 小端），软浮点，已在 QEMU 上测试通过
+- Intel x86（fpc-x86），软浮点
+- x86（Delphi + FPC），硬浮点
+- Intel x64（fpc-x86_64），软浮点
+- x86-64（Delphi + FPC），硬浮点
+- ARM（fpc-arm32-eabi，软浮点）：ARMV3、ARMV4、ARMV4T、ARMV5、ARMV5T、ARMV5TE、ARMV5TEJ
+- ARM（fpc-arm32-eabi，硬浮点）：ARMV6、ARMV6K、ARMV6T2、ARMV6Z、ARMV6M、ARMV7、ARMV7A、ARMV7R、ARMV7M、ARMV7EM
+- ARM（fpc-arm64-eabi，硬浮点）：ARMV8、aarch64
 
 # 更新日志
 
@@ -52,9 +52,7 @@ zSound是从游戏引擎剥离而出的跨平台音频引擎，它支持所有�
 
 修复内核中的内存越界bug：该bug的症状为无故提示内存无法访问，通过正常debug很难排除，这是是内存越界时所造成的bug
 
-
-
-- create by.qq600585
+- 作者：QQ 600585
 
 ---
 
